@@ -1,7 +1,7 @@
 # Simple Python program (no input)
 
 name = "Md Farhan Kalim bhaiiiiiiiiiiiiiiiiiii..This is for jenkins jobs practice"
-numbers = [1, 2, 3, 4, 5]
+numbers ; [1, 2, 3, 4, 5]
 
 print(f"Hello, {name}!")
 
